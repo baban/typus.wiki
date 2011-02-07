@@ -1,46 +1,46 @@
 ## Overview
 
-* [Home](wiki)
-* [Getting Started](wiki/overview-getting-started)
-* [Typus at a Glance](wiki/overview-typus-at-a-glance)
-* [Supported Features](wiki/overview-supported-features)
-* [Architectural Goals](wiki/overview-architectural-goals)
+* [Home](http://github.com/fesplugas/typus/wiki)
+* [Getting Started](http://github.com/fesplugas/typus/wiki/overview-getting-started)
+* [Typus at a Glance](http://github.com/fesplugas/typus/wiki/overview-typus-at-a-glance)
+* [Supported Features](http://github.com/fesplugas/typus/wiki/overview-supported-features)
+* [Architectural Goals](http://github.com/fesplugas/typus/wiki/overview-architectural-goals)
 
 ## Basic Info
 
-* [Requirements](wiki/requirements)
-* [MIT License](wiki/mit-license)
-* [Change Log](wiki/change-log)
-* [Credits](wiki/credits)
+* [Requirements](http://github.com/fesplugas/typus/wiki/requirements)
+* [MIT License](http://github.com/fesplugas/typus/wiki/mit-license)
+* [Change Log](http://github.com/fesplugas/typus/wiki/change-log)
+* [Credits](http://github.com/fesplugas/typus/wiki/credits)
 
 ## Installation
 
-* [Instructions](wiki/installation-instructions)
-* [Generators](wiki/installation-generators)
-* [Rake Tasks](wiki/installation-rake-tasks)
-* [Upgrading](wiki/installation-upgrading)
-* [Troubleshooting](wiki/installation-troubleshooting)
+* [Instructions](http://github.com/fesplugas/typus/wiki/installation-instructions)
+* [Generators](http://github.com/fesplugas/typus/wiki/installation-generators)
+* [Rake Tasks](http://github.com/fesplugas/typus/wiki/installation-rake-tasks)
+* [Upgrading](http://github.com/fesplugas/typus/wiki/installation-upgrading)
+* [Troubleshooting](http://github.com/fesplugas/typus/wiki/installation-troubleshooting)
 
 ## Configuration
 
-* [Initializers](wiki/configuration-initializers)
-* [Resources](wiki/configuration-resources)
-* [Resource](wiki/configuration-resource)
-* [Roles](wiki/configuration-roles)
+* [Initializers](http://github.com/fesplugas/typus/wiki/configuration-initializers)
+* [Resources](http://github.com/fesplugas/typus/wiki/configuration-resources)
+* [Resource](http://github.com/fesplugas/typus/wiki/configuration-resource)
+* [Roles](http://github.com/fesplugas/typus/wiki/configuration-roles)
 
 ## Customization
 
-* [User Interface](wiki/customization-user-interface)
-* [Attribute Templates](wiki/customization-attribute-templates)
+* [User Interface](http://github.com/fesplugas/typus/wiki/customization-user-interface)
+* [Attribute Templates](http://github.com/fesplugas/typus/wiki/customization-attribute-templates)
 
 ## Recipes
 
-* [Adding a Rich Text Editor](wiki/recipes-adding-a-rich-text-editor)
-* [Custom Actions](wiki/recipes-custom-actions)
-* [Single Table Inheritance](wiki/recipes-single-table-inheritance)
-* [Namespaced Models](wiki/recipes-namespaced-models)
-* [Configuration Files](wiki/configuration-files)
-* [Testing the Plugin](wiki/testing-the-plugin)
+* [Adding a Rich Text Editor](http://github.com/fesplugas/typus/wiki/recipes-adding-a-rich-text-editor)
+* [Custom Actions](http://github.com/fesplugas/typus/wiki/recipes-custom-actions)
+* [Single Table Inheritance](http://github.com/fesplugas/typus/wiki/recipes-single-table-inheritance)
+* [Namespaced Models](http://github.com/fesplugas/typus/wiki/recipes-namespaced-models)
+* [Configuration Files](http://github.com/fesplugas/typus/wiki/configuration-files)
+* [Testing the Plugin](http://github.com/fesplugas/typus/wiki/testing-the-plugin)
 
 ## Additional Resources
 
