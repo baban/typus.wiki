@@ -10,7 +10,7 @@ concentrate on your application instead of the bits to manage the system.
 
 **Typus** is the "old latin" word for **type** which stands for:
 
-> A category of people or things having common characteristics.
+    A category of people or things having common characteristics.
 
 You can try a demo [here][2].
 
