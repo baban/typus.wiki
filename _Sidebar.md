@@ -1,7 +1,7 @@
 ## Overview
 
 * [Home](wiki)
-* [Getting Started](overview-getting-started)
+* [Getting Started](wiki/overview-getting-started)
 * Typus at a Glance
 * Supported Features
 * Architectural Goals
