@@ -3,7 +3,7 @@
 You can configure the admin panel using the initializer the generator created.
 You can find it at {{{config/initializers/typus.rb}}}.
 
-== <a name="admin_title" href="#admin_title">Admin Title</a>
+== Admin Title
 
 The {{{admin_title}}} is what is shown on the login page and as a header of
 the admin panel. When the generator is run the application will use the folder
@@ -15,7 +15,7 @@ Typus.setup do |config|
 end
 }}}
 
-== <a name="admin_sub_title" href="#admin_sub_title">Admin Sub Title</a>
+== Admin Sub Title
 
 The {{{admin_sub_title}}} is shown at the login page and at the admin panel
 footer.
@@ -26,7 +26,7 @@ Typus.setup do |config|
 end
 }}}
 
-== <a name="authentication" href="#authentication">Authentication</a>
+== Authentication
 
 There are 3 authentication methods: {{{none}}}, {{{basic}}}, {{{session}}}.
 By default the application uses the //none//. To use the //session// method,
@@ -41,7 +41,7 @@ end
 
 With the {{{session}}} authentication you'll be able to use roles.
 
-== <a name="mailer_sender" href="#mailer_sender">Mailer Sender</a>
+== Mailer Sender
 
 Recover password is disabled by default. To enable it you should provide an
 email address which will be shown as the sender.
@@ -52,7 +52,7 @@ Typus.setup do |config|
 end
 }}}
 
-== <a name="master_role" href="#master_role">Master Role</a>
+== Master Role
 
 This is the value of the master role of the application. By default we use
 the role admin as the default value.
@@ -63,7 +63,7 @@ Typus.setup do |config|
 end
 }}}
 
-== <a name="user_class_name" href="#user_class_name">User Class Name</a>
+== User Class Name
 
 {{{
 Typus.setup do |config|
@@ -71,7 +71,7 @@ Typus.setup do |config|
 end
 }}}
 
-== <a name="user_fk" href="#user_fk">User Fk</a>
+== User Fk
 
 {{{
 Typus.setup do |config|
