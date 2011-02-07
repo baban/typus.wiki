@@ -1,9 +1,3 @@
----
-title: User Interface
-
-parent_title: Customization
----
-
 = User Interface
 
 You can customize the admin panel interface overwriting the default templates

@@ -1,7 +1,3 @@
----
-title: Requirements
----
-
 = Requirements
 
 A **Rails 3.0** application and a clean {{{admin}}} namespace, this means,

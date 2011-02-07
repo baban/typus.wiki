@@ -1,7 +1,3 @@
----
-title: MIT License
----
-
 = MIT License
 
 {{{

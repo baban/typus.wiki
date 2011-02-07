@@ -1,15 +1,3 @@
----
-title: Single Table Inheritance
-
-parent_title: Recipes
-
-previous_title: Custom Actions
-previous_link: /recipes/custom-actions/
-
-next_title: Namespaced Models
-next_link: /recipes/namespaced-models/
----
-
 = Single Table Inheritance
 
 Single Table Inheritance in **Typus** is relatively simple. For each 

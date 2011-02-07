@@ -1,15 +1,3 @@
----
-title: Namespaced Models
-
-parent_title: Recipes
-
-previous_title: Single Table Inheritance
-previous_link: /recipes/single-table-inheritance/
-
-next_title: Managing Configuration Files
-next_link: /recipes/configuration-files/
----
-
 = Namespaced Models
 
 If you want to be able to use {{{delayed_job}}} you need to add the following

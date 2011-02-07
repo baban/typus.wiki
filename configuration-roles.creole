@@ -1,9 +1,3 @@
----
-title: Roles
-
-parent_title: Configuration
----
-
 = Roles
 
 **Typus** roles are stored on {{{yaml}}} files.

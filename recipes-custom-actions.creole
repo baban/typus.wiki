@@ -1,15 +1,3 @@
----
-title: Custom Actions
-
-parent_title: Recipes
-
-previous_title: Adding a Rich Text Editor
-previous_link: /recipes/rich-text-editor/
-
-next_title: Single Table Inheritance
-next_link: /recipes/single-table-inheritance/
----
-
 = Custom Actions
 
 You can override and extend Admin::ResourcesController with your methods. 

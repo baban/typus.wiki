@@ -1,9 +1,3 @@
----
-title: Initializers
-
-parent_title: Configuration
----
-
 = Initializers
 
 You can configure the admin panel using the initializer the generator created.

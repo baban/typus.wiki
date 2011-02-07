@@ -1,9 +1,3 @@
----
-title: Generators
-
-parent_title: Installation
----
-
 = Generators
 
 Once the gem is installed you need to run a generator to copy **Typus**

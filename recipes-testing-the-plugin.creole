@@ -1,9 +1,3 @@
----
-title: Testing the Plugin
-
-parent_title: Recipes
----
-
 = Testing the Plugin
 
 Clone the repository.

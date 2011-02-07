@@ -1,9 +1,3 @@
----
-title: Attribute Templates
-
-parent_title: Customization
----
-
 = Attribute Templates
 
 It is possible to change the presentation for an attribute within the form.

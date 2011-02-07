@@ -1,9 +1,3 @@
----
-title: Upgrading
-
-parent_title: Installation
----
-
 = Upgrading
 
 Generally there are not big changes in **Typus** configuration files, but

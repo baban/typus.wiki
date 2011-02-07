@@ -1,15 +1,3 @@
----
-title: Configuration Files
-
-parent_title: Recipes
-
-previous_title: Namespaced Models
-previous_link: /recipes/namespaced-models/
-
-next_title: Testing the Plugin
-next_link: /recipes/testing-the-plugin/
----
-
 = Configuration Files
 
 You can split your configuration files in several files so it can be easier to 

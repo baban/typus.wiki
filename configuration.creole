@@ -1,7 +1,3 @@
----
-title: Documentation
----
-
 = Documentation
 
 * [[/documentation/installation/|Installing Typus]]

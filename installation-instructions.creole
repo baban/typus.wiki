@@ -1,9 +1,3 @@
----
-title: Instructions
-
-parent_title: Installation
----
-
 = Installation Instructions
 
 To install **Typus**, edit the application {{{Gemfile}}} and add the following

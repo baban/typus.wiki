@@ -1,15 +1,3 @@
----
-title: Adding a Rich Text Editor
-
-parent_title: Recipes
-
-previous_title: 
-previous_link: 
-next_title: Custom Actions
-next_link: /recipes/custom-actions/
-
----
-
 = Adding a Rich Text Editor
 
 You can add a **Rich Text Editor**, ([[http://ckeditor.com/|CKEditor]]), to
