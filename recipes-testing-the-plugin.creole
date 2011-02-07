@@ -7,20 +7,26 @@ $ git clone https://github.com/fesplugas/typus.git
 $ cd typus
 }}}
 
-Test **Typus** with a {{{SQLite3}}} database: (default)
+== SQLite3 (default)
+
+Run the following commands:
 
 {{{
 $ rake
 }}}
 
-Test **Typus** with a {{{MySQL}}} database:
+== MySQL
+
+Run the following commands:
 
 {{{
 $ mysqladmin -u root create typus_test
 $ rake DB=mysql
 }}}
 
-Test **Typus** with a {{{PostgreSQL}}} database:
+== PostgreSQL
+
+Run the following commands:
 
 {{{
 $ createdb typus_test
