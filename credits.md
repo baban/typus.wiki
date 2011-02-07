@@ -1,4 +1,4 @@
-= Credits
+# Credits
 
 Somehow involved in the project:
 
