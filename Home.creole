@@ -1,7 +1,3 @@
----
-title: "Admin Panel for Ruby on Rails Applications"
----
-
 = Admin Panel for Ruby on Rails Applications
 
 **Typus** is a control panel for [[http://rubyonrails.org/|Ruby on Rails]] 
