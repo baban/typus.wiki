@@ -1,4 +1,4 @@
-# Admin Panel for Ruby on Rails Applications
+# Home
 
 **Typus** is a control panel for [Ruby on Rails][1] applications to allow
 trusted users edit structured content.
