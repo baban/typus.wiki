@@ -10,7 +10,7 @@
 
 * [Requirements](http://github.com/fesplugas/typus/wiki/requirements)
 * [MIT License](http://github.com/fesplugas/typus/wiki/mit-license)
-* [Change Log](http://github.com/fesplugas/typus/wiki/change-log)
+* [Changelog](http://github.com/fesplugas/typus/wiki/changelog)
 * [Credits](http://github.com/fesplugas/typus/wiki/credits)
 
 ## Installation
