@@ -30,7 +30,7 @@ views/admin/resources/edit.html.erb
 views/admin/resources/show.html.erb
 }}}
 
-For <var>articles</var>:
+For {{{articles}}}:
 
 {{{
 views/admin/articles/index.html.erb
@@ -51,7 +51,7 @@ views/admin/resources/_edit.html.erb
 views/admin/resources/_show.html.erb
 }}}
 
-For <var>articles</var>:
+For {{{articles}}}:
 
 {{{
 views/admin/articles/_index.html.erb
