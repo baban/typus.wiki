@@ -1,10 +1,10 @@
 ## Overview
 
 * [Home](http://github.com/fesplugas/typus/wiki)
-* [Getting Started](http://github.com/fesplugas/typus/wiki/overview-getting-started)
-* [Typus at a Glance](http://github.com/fesplugas/typus/wiki/overview-typus-at-a-glance)
-* [Supported Features](http://github.com/fesplugas/typus/wiki/overview-supported-features)
-* [Architectural Goals](http://github.com/fesplugas/typus/wiki/overview-architectural-goals)
+* [Getting Started](http://github.com/fesplugas/typus/wiki/overview-getting-started) (Pending)
+* [Typus at a Glance](http://github.com/fesplugas/typus/wiki/overview-typus-at-a-glance) (Pending)
+* [Supported Features](http://github.com/fesplugas/typus/wiki/overview-supported-features) (Pending)
+* [Architectural Goals](http://github.com/fesplugas/typus/wiki/overview-architectural-goals) (Pending)
 
 ## Basic Info
 
@@ -19,7 +19,7 @@
 * [Generators](http://github.com/fesplugas/typus/wiki/installation-generators)
 * [Rake Tasks](http://github.com/fesplugas/typus/wiki/installation-rake-tasks)
 * [Upgrading](http://github.com/fesplugas/typus/wiki/installation-upgrading)
-* [Troubleshooting](http://github.com/fesplugas/typus/wiki/installation-troubleshooting)
+* [Troubleshooting](http://github.com/fesplugas/typus/wiki/installation-troubleshooting) (Pending)
 
 ## Configuration
 
@@ -39,8 +39,8 @@
 * [Custom Actions](http://github.com/fesplugas/typus/wiki/recipes-custom-actions)
 * [Single Table Inheritance](http://github.com/fesplugas/typus/wiki/recipes-single-table-inheritance)
 * [Namespaced Models](http://github.com/fesplugas/typus/wiki/recipes-namespaced-models)
-* [Configuration Files](http://github.com/fesplugas/typus/wiki/configuration-files)
-* [Testing the Plugin](http://github.com/fesplugas/typus/wiki/testing-the-plugin)
+* [Configuration Files](http://github.com/fesplugas/typus/wiki/recipes-configuration-files)
+* [Testing the Plugin](http://github.com/fesplugas/typus/wiki/recipes-testing-the-plugin)
 
 ## Additional Resources
 
