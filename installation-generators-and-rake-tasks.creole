@@ -1,4 +1,4 @@
-= Generators & Rake Tasks
+= Generators and Rake Tasks
 
 Once the gem is installed you need to run a generator to copy **Typus**
 stylesheets, images and other required files into your application.
