@@ -1,7 +1,0 @@
-= Rake Tasks
-
-To see a list of **Typus** related tasks run:
-
-{{{
-$ rake -T typus
-}}}

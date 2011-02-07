@@ -1,4 +1,4 @@
-= Generators
+= Generators & Rake Tasks
 
 Once the gem is installed you need to run a generator to copy **Typus**
 stylesheets, images and other required files into your application.
@@ -28,4 +28,10 @@ If you want to customize views you can copy default views to your application.
 
 {{{
 $ rails generate typus:views
+}}}
+
+To see a list of **Typus** related tasks run:
+
+{{{
+$ rake -T typus
 }}}
