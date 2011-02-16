@@ -13,6 +13,10 @@ the default authentication mechanism for my new apps.
 
 == 3.0.8
 
+**[FIXED]** Missing alias. (Commit 2af7d4cfd98bb0)
+
+== 3.0.7
+
 **[CHANGED]** Updated assets. Please run the `typus:assets` generator in order
 to create the new files on the new location.
 
