@@ -6,9 +6,9 @@
 
 == 3.0.9 (unreleased)
 
-**[NEW]** Refactored and renamed `User` extensions to `AdminUserV1`.
+**[NEW]** Refactored and renamed {{{User}}} extensions to {{{AdminUserV1}}}.
 
-**[NEW]** `AdminUserV2` which uses `bcrypt` and it's simpler. This will be
+**[NEW]** {{{AdminUserV2}}} which uses {{{bcrypt}}} and it's simpler. This will be
 the default authentication mechanism for my new apps.
 
 == 3.0.8
