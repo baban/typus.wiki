@@ -1,6 +1,22 @@
 = Changelog
 
-== 3.0.3 (Unreleased)
+== 3.1.0 (unreleased)
+
+**[NEW]** Mountable apps support!
+
+== 3.0.9 (unreleased)
+
+**[NEW]** Refactored and renamed `User` extensions to `AdminUserV1`.
+
+**[NEW]** `AdminUserV2` which uses `bcrypt` and it's simpler. This will be
+the default authentication mechanism for my new apps.
+
+== 3.0.8
+
+**[CHANGED]** Updated assets. Please run the `typus:assets` generator in order
+to create the new files on the new location.
+
+== 3.0.3
 
 **[NEW]** Support for has many through relationships. [jmeiss]
 
