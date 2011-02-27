@@ -35,7 +35,7 @@
 
 ## Recipes
 
-* [Adding a Rich Text Editor](http://github.com/fesplugas/typus/wiki/recipes-adding-a-rich-text-editor)
+* [Adding a Rich Text Editor](http://github.com/fesplugas/typus/wiki/recipes-rich-text-editor)
 * [Custom Actions](http://github.com/fesplugas/typus/wiki/recipes-custom-actions)
 * [Single Table Inheritance](http://github.com/fesplugas/typus/wiki/recipes-single-table-inheritance)
 * [Namespaced Models](http://github.com/fesplugas/typus/wiki/recipes-namespaced-models)
