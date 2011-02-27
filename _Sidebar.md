@@ -31,6 +31,7 @@
 
 * [User Interface](http://github.com/fesplugas/typus/wiki/customization-user-interface)
 * [Attribute Templates](http://github.com/fesplugas/typus/wiki/customization-attribute-templates)
+* [Selectors](http://github.com/fesplugas/typus/wiki/customization-selectors)
 
 ## Recipes
 
