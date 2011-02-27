@@ -40,6 +40,7 @@
 * [Namespaced Models](http://github.com/fesplugas/typus/wiki/recipes-namespaced-models)
 * [Configuration Files](http://github.com/fesplugas/typus/wiki/recipes-configuration-files)
 * [Testing the Plugin](http://github.com/fesplugas/typus/wiki/recipes-testing-the-plugin)
+* [Devise Authentication](http://github.com/fesplugas/typus/wiki/recipes-devise-authentication)
 
 ## Additional Resources
 
