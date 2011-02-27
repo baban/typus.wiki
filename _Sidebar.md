@@ -18,7 +18,7 @@
 * [Instructions](http://github.com/fesplugas/typus/wiki/installation-instructions)
 * [Generators and Rake Tasks](http://github.com/fesplugas/typus/wiki/installation-generators-and-rake-tasks)
 * [Upgrading](http://github.com/fesplugas/typus/wiki/installation-upgrading)
-* [Troubleshooting](http://github.com/fesplugas/typus/wiki/installation-troubleshooting) (Pending)
+* [Troubleshooting](http://github.com/fesplugas/typus/wiki/installation-troubleshooting)
 
 ## Configuration
 
