@@ -28,7 +28,9 @@ end
 
 == Authentication
 
-There are 3 authentication methods: {{{none}}}, {{{basic}}}, {{{session}}}.
+There are 3 authentication methods: {{{none}}}, {{{basic}}}, {{{session}}} and
+{{{devise}}}.
+
 By default the application uses the //none//. To use the //session// method,
 you'll need to run the {{{typus:migration}}} generator as a users table is
 needed.
