@@ -49,7 +49,7 @@
 * [Application Demo](http://demo.typuscms.com/)
 * [Gems](http://rubygems.org/gems/typus)
 * [Plugin Source Code](http://github.com/fesplugas/typus)
-* [Mailing List](http://groups.google.com/typus)
+* [Mailing List](http://groups.google.com/group/typus)
 * [Bug reports](https://github.com/fesplugas/typus/issues)
 * [Contributors List](https://github.com/fesplugas/typus/contributors)
 * [Donate](http://pledgie.com/campaigns/11233)
