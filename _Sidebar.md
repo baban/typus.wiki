@@ -55,3 +55,4 @@
 * [Donate](http://pledgie.com/campaigns/11233)
 * [Ruby Toolbox](http://ruby-toolbox.com/categories/rails_admin_interfaces.html)
 * [Using Heroku to host your Rails CMS](http://www.joshcrews.com/2010/03/using-heroku-to-host-your-rails-cms/)
+* [Setting up the CI server](http://github.com/fesplugas/typus/wiki/ci-server)
