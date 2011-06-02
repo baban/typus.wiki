@@ -36,7 +36,5 @@ application.
 app/views/admin/memcached/index.html.erb
 }}}
 
-<div class="important">
 **Remember:** In order to have access to the "tableless resources" you need to
 add them to the roles. ([[/documentation/configuration-roles/|Roles Configuration]])
-</div>

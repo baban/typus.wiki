@@ -142,10 +142,8 @@ Post:
     list: title, slug
 }}}
 
-<div class="important">
 **Note:** When using a virtual attribute you won't be able to search, filter
 or order by that attribute.
-</div>
 
 == Relationships
 
@@ -181,9 +179,7 @@ Post:
   order_by: name, -created_at
 }}}
 
-<div class="important">
 **Note:** Adding minus (-) sign before the attribute will make the order DESC.
-</div>
 
 == Searches
 
@@ -236,10 +232,8 @@ class Video < ActiveRecord::Base
 end
 }}}
 
-<div class="important">
 **Note:** If the selector is not defined, you'll see a {{{text field}}}
 instead of a {{{select field}}}.
-</div>
 
 == Booleans
 

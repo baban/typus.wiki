@@ -53,6 +53,4 @@ which is class {{{class Admin::SalePropertiesController < Admin::ResourcesContro
 Once this is done, restart your Rails application and visit the admin 
 route - the new STI tables should now be available.
 
-<div class="important">
 **Note:** Written by [[http://amasses.net/|Matthew Savage]].
-</div>

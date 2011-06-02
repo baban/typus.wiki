@@ -12,7 +12,5 @@ config/typus/presentation.yml
 config/typus/presentation_roles.yml
 }}}
 
-<div class="important">
 **Note:** Remember files are loaded alphabetically and last loaded files
 override previous settings.
-</div>
