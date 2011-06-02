@@ -18,44 +18,29 @@ To override dashboard's sidebar:
 views/admin/dashboard/_sidebar.html.erb
 }}}
 
-== Resources
+== Resource views and partials
 
-You can override views for all resources or by resource.
+You can override views and partials for all resources or by resource.
 
 For all resources:
 
 {{{
 views/admin/resources/index.html.erb
-views/admin/resources/edit.html.erb
-views/admin/resources/show.html.erb
-}}}
-
-For {{{articles}}}:
-
-{{{
-views/admin/articles/index.html.erb
-views/admin/articles/edit.html.erb
-views/admin/articles/show.html.erb
-}}}
-
-== Partials on Resources
-
-You can override partials for all resources or by resource.
-
-For all resources:
-
-{{{
 views/admin/resources/_index.html.erb
+views/admin/resources/new.html.erb
 views/admin/resources/_new.html.erb
+views/admin/resources/edit.html.erb
 views/admin/resources/_edit.html.erb
+views/admin/resources/show.html.erb
 views/admin/resources/_show.html.erb
 }}}
 
 For {{{articles}}}:
 
 {{{
+views/admin/articles/index.html.erb
 views/admin/articles/_index.html.erb
-views/admin/articles/_new.html.erb
-views/admin/articles/_edit.html.erb
-views/admin/articles/_show.html.erb
+...
+views/admin/resources/show.html.erb
+views/admin/resources/_show.html.erb
 }}}
