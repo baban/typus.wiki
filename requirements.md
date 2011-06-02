@@ -1,5 +1,7 @@
 # Requirements
 
+## Are you using Rails 3.0?
+
 A **Rails 3.0** application and a clean `admin` namespace, this means,
 your application should not have any controllers under `controllers/admin`
 as **Typus** will be "mounted" there.
