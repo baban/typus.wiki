@@ -5,8 +5,8 @@ To install `Typus`, edit the application `Gemfile` and add:
     gem 'typus'
 
     # Bundle edge Typus instead:
-    # gem 'typus', :git => 'https://github.com/fesplugas/typus.git'
-    # gem 'typus', :git => 'https://github.com/fesplugas/typus.git', :branch => '3-1-unstable'
+    # gem 'typus', :git => 'https://github.com/typus/typus.git'
+    # gem 'typus', :git => 'https://github.com/typus/typus.git', :branch => '3-1-unstable'
 
 Install the gem using bundler:
 

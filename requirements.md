@@ -11,11 +11,11 @@ controllers under `controllers/admin` as **Typus** will be "mounted" there.
 have plans to mantain this version anymore but is still available for download
 at [GitHub][1].
 
-    $ script/plugin install https://github.com/fesplugas/typus.git -r 2-3-stable
+    $ script/plugin install https://github.com/typus/typus.git -r 2-3-stable
 
 **Note**: Not all documentation of this site works on the **Rails 2.3**
 version of **Typus**. I recommend you upgrading to **Rails 3.0** in order to
 use the latest **Typus** features.
 
-[1]: https://github.com/fesplugas/typus/tree/2-3-stable
+[1]: https://github.com/typus/typus/tree/2-3-stable
 

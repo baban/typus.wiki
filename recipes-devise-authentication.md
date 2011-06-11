@@ -10,14 +10,14 @@ To use `typus` with `devise` you only need to set the `authentication` and
       config.user_class_name = "AdminUser"
     end
 
-[1]: https://github.com/fesplugas/typus/tree/wip/devise
+[1]: https://github.com/typus/typus/tree/wip/devise
 
 ## Step by step
 
 Add `typus` and `devise` to your `Gemfile`:
 
     gem 'devise'
-    gem 'typus', :git => 'git://github.com/fesplugas/typus.git', :branch => 'wip/devise'
+    gem 'typus', :git => 'git://github.com/typus/typus.git', :branch => 'wip/devise'
 
 Configure and install `devise`:
 

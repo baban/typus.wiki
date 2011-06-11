@@ -31,7 +31,7 @@ Add **Typus** to your `Gemfile`.
     gem 'typus'
 
     # Bundle edge typus instead:
-    # gem 'typus', :git => 'https://github.com/fesplugas/typus.git'
+    # gem 'typus', :git => 'https://github.com/typus/typus.git'
 
 Update your bundle.
 
@@ -67,4 +67,4 @@ Send your inquiries to <contact@typuscms.com>.
 [1]: http://rubyonrails.org/
 [2]: http://demo.typuscms.com/
 [3]: http://pledgie.com/campaigns/11233
-[4]: http://github.com/fesplugas/typus
+[4]: http://github.com/typus/typus

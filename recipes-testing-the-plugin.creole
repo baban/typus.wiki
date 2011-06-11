@@ -3,7 +3,7 @@
 Clone the repository.
 
 {{{
-$ git clone https://github.com/fesplugas/typus.git
+$ git clone https://github.com/typus/typus.git
 $ cd typus
 }}}
 
