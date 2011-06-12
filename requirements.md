@@ -18,4 +18,3 @@ version of **Typus**. I recommend you upgrading to **Rails 3.0** in order to
 use the latest **Typus** features.
 
 [1]: https://github.com/typus/typus/tree/2-3-stable
-
