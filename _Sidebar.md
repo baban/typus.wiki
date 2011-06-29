@@ -20,12 +20,12 @@
 
 ## Recipes
 
-* [Adding a Rich Text Editor](http://github.com/typus/typus/wiki/recipes-rich-text-editor)
-* [Custom Actions](http://github.com/typus/typus/wiki/recipes-custom-actions)
-* [Single Table Inheritance](http://github.com/typus/typus/wiki/recipes-single-table-inheritance)
 * [Configuration Files](http://github.com/typus/typus/wiki/recipes-configuration-files)
-* [Testing the Plugin](http://github.com/typus/typus/wiki/recipes-testing-the-plugin)
+* [Custom Actions](http://github.com/typus/typus/wiki/recipes-custom-actions)
 * [Devise Authentication](http://github.com/typus/typus/wiki/recipes-devise-authentication)
+* [Adding a Rich Text Editor](http://github.com/typus/typus/wiki/recipes-rich-text-editor)
+* [Single Table Inheritance](http://github.com/typus/typus/wiki/recipes-single-table-inheritance)
+* [Testing the Plugin](http://github.com/typus/typus/wiki/recipes-testing-the-plugin)
 
 ## Additional Resources
 
