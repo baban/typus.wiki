@@ -30,7 +30,6 @@
 
 ## Additional Resources
 
-* [Application Template](http://core.typuscms.com/templates/desmond.rb)
 * [Application Demo](http://demo.typuscms.com/)
 * [Gems](http://rubygems.org/gems/typus)
 * [Plugin Source Code](http://github.com/typus/typus)
