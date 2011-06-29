@@ -4,7 +4,7 @@
 * [Supported Features](http://github.com/typus/typus/wiki/overview-supported-features) (Pending)
 * [Architectural Goals](http://github.com/typus/typus/wiki/overview-architectural-goals) (Pending)
 * [Changelog](http://github.com/typus/typus/wiki/changelog)
-* [Aditional Resources](http://github.com/typus/typus/wiki/aditional-resources)
+* [Additional Resources](http://github.com/typus/typus/wiki/additional-resources)
 
 ## Installation
 
