@@ -1,4 +1,4 @@
-## Additional Resources
+# Additional Resources
 
 * [Application Demo](http://demo.typuscms.com/)
 * [Gems](http://rubygems.org/gems/typus)
@@ -7,6 +7,9 @@
 * [Bug reports](https://github.com/typus/typus/issues)
 * [Contributors List](https://github.com/typus/typus/contributors)
 * [Donate](http://pledgie.com/campaigns/11233)
+* [Setting up the CI server](http://github.com/typus/typus/wiki/ci-server)
+
+## Elsewhere
+
 * [Ruby Toolbox](http://ruby-toolbox.com/categories/rails_admin_interfaces.html)
 * [Using Heroku to host your Rails CMS](http://www.joshcrews.com/2010/03/using-heroku-to-host-your-rails-cms/)
-* [Setting up the CI server](http://github.com/typus/typus/wiki/ci-server)
