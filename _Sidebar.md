@@ -23,7 +23,6 @@
 * [Adding a Rich Text Editor](http://github.com/typus/typus/wiki/recipes-rich-text-editor)
 * [Custom Actions](http://github.com/typus/typus/wiki/recipes-custom-actions)
 * [Single Table Inheritance](http://github.com/typus/typus/wiki/recipes-single-table-inheritance)
-* [Namespaced Models](http://github.com/typus/typus/wiki/recipes-namespaced-models)
 * [Configuration Files](http://github.com/typus/typus/wiki/recipes-configuration-files)
 * [Testing the Plugin](http://github.com/typus/typus/wiki/recipes-testing-the-plugin)
 * [Devise Authentication](http://github.com/typus/typus/wiki/recipes-devise-authentication)
