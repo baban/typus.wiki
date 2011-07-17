@@ -1,52 +1,47 @@
 # Devise Authentication
 
-**Note**: This feature is in a [branch][1].
-
-To use `typus` with `devise` you only need to set the `authentication` and
-`user_class_name` options in the `typus.rb` initializer.
-
-    Typus.setup do |config|
-      config.authentication = :devise
-      config.user_class_name = "AdminUser"
-    end
-
-[1]: https://github.com/typus/typus/tree/wip/devise
-
-## Step by step
-
 Add `typus` and `devise` to your `Gemfile`:
 
-    gem 'devise'
-    gem 'typus', :git => 'git://github.com/typus/typus.git', :branch => 'wip/devise'
+    gem "devise", "~> 1.4.2"
+    gem "typus", "~> 3.1.0.rc17"
 
-Configure and install `devise`:
+Generate `devise` required stuff:
 
-    # rails g devise:install <= Read the instructions
-    # rails g devise AdminUser
+    # rails generate devise:install
+    # rails generate devise AdminUser
     # rake db:migrate
 
-Once installed you can run `typus` generator:
+Run the `typus` generator:
 
-    # rails g typus
+    # rails generate typus
 
-And configure the initializer:
+Configure the initializer:
 
     # config/initializers/typus.rb
     Typus.setup do |config|
       config.authentication = :devise
-      config.user_class_name = "AdminUser"
     end
 
-Now start your application and go to <http://localhost:3000/admin>.
+There are some changes you need to do to your `AdminUser`. ([This is how it
+looks like in the demo application][admin_user.rb].
 
-## Gotchas
+    require 'typus/orm/active_record/user/instance_methods'
+    require 'typus/orm/active_record/user/instance_methods_more'
 
-1. By default `devise` enables user registration. I suggest disabling that
-   functionality and create the first user from the _rails console_.
+    class DeviseUser < ActiveRecord::Base
+      # Include default devise modules. Others available are:
+      # :registerable, :token_authenticatable, :encryptable, :confirmable, :lockable, :timeoutable and :omniauthable
+      devise :database_authenticatable, :recoverable, :rememberable, :trackable, :validatable
 
-2. Using this method all `devise` users are considered to have the user `role`.
-   Adding the `role` field into the `devise` users table will allow you to
-   have access by role.
+      # Setup accessible (or protected) attributes for your model
+      attr_accessible :email, :password, :password_confirmation, :remember_me
+      attr_accessible :email, :password, :password_confirmation, :remember_me, :as => :admin
 
-3. There's not a feature to "enable" and disable users. (This will be fixed
-   soon)
+      include Typus::Orm::ActiveRecord::User::InstanceMethods
+      include Typus::Orm::ActiveRecord::User::InstanceMethodsMore
+    end
+
+Finally start your application and go to <http://localhost:3000/admin>, you
+should be redirected to the sign in form provided by devise.
+
+[admin_user.rb]: https://github.com/typus/demo/blob/master/app/models/devise_user.rb
