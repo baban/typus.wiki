@@ -1,28 +1,17 @@
 # Selectors
 
-Form selectors are using the instance method `to_label`:
+Form selectors are using the instance method `to_label` to show instantiated
+models.
 
-    def to_label
-      if respond_to?(:name) && send(:name).present?
-        send(:name)
-      else
-        [self.class, id].join("#")
-      end
-    end
-
-This means that having the following `ActiveRecord::Base` class:
+Having the following model definition:
 
     class Entry < ActiveRecord::Base
-      # Attributes: title, content
+      # Attributes: title, author, content
     end
 
-Selectors will look like this:
+Selectors will look like this: `Entry#1` (Model and Id of the item).
 
-    Entry#1
-    Entry#2
-    Entry#3
-
-Defining the method `to_label` allows you to show the information you want to:
+Override the method `to_label` to show the information you want to:
 
     class Entry < ActiveRecord::Base
       # Attributes: title, author, content
