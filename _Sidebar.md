@@ -1,8 +1,6 @@
 ## Overview
 
 * [Home](http://github.com/typus/typus/wiki)
-* [Supported Features](http://github.com/typus/typus/wiki/overview-supported-features) (Pending)
-* [Architectural Goals](http://github.com/typus/typus/wiki/overview-architectural-goals) (Pending)
 * [Changelog](http://github.com/typus/typus/wiki/changelog)
 * [Additional Resources](http://github.com/typus/typus/wiki/additional-resources)
 
