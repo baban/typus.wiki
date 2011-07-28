@@ -25,3 +25,4 @@
 * [Adding a Rich Text Editor](http://github.com/typus/typus/wiki/recipes-rich-text-editor)
 * [Single Table Inheritance](http://github.com/typus/typus/wiki/recipes-single-table-inheritance)
 * [Testing the Plugin](http://github.com/typus/typus/wiki/recipes-testing-the-plugin)
+* [Fixing 0-byte export issues on Heroku and other distributed platforms](https://github.com/typus/typus/wiki/Using-Typus%27-export-features-on-Heroku-%28fixes-the-0-byte-export-issue%29)
