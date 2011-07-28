@@ -31,3 +31,24 @@ Your controller will look like this ...
       end
 
     end
+
+# Custom Action Defined In Controller
+
+
+	class Admin::UsersController < Admin::ResourcesController
+	  def reset_password
+	    User.find(params[:id]).send_reset_password_instructions
+	    redirect_to :back
+	  end
+	
+	  before_filter do
+	    append_resources_action('Reset Password', {:action => 'reset_password'}, {:confirm => Typus::I18n.t("Reset password for %{resource}?", :resource => @resource.model_name.human)})
+	  end
+	
+	end
+	
+adds in a link at the top of the form for editing the user to reset the password. You still have to 
+add permission for this action in the roles.yml file
+
+	admin:
+		User: create, read, update, delete, reset_password
