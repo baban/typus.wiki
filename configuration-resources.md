@@ -139,12 +139,36 @@ appear on the listings.
 
 ## Filters
 
-Define which filters you want to have on an specific model. (i.e. show status,
-author and created_at filters for posts)
+To add filters to a model you need to add the following configuration option
+to the yaml file:
+
+    Post:
+      ...
+      filters: ...
+
+Example: Show status, author and created_at filters on posts.
 
     Post:
       ...
       filters: status, author, created_at
+
+Attributes with `boolean`, `date`, `datetime` and `timestamp` data types and
+associations will work by default. If you want to have custom filters there's
+a little more of work involved.
+
+Example: Show available locales for posts.
+
+    # config/typus/posts.yml
+    Post:
+      ...
+      filters: locale
+
+    # app/models/post.rb
+    class Post < ActiveRecord::Base
+      def self.locales
+        Typus::I18n.available_locales
+      end
+    end
 
 ## Order
 
