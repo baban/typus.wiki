@@ -29,7 +29,7 @@ Download [CKEditor][ckeditor] and unpack it into `public/vendor`.
     $ cd public/vendor
     $ curl -O http://download.cksource.com/CKEditor/CKEditor/CKEditor%203.6.1/ckeditor_3.6.1.tar.gz
     $ tar xvzf ckeditor_3.6.1.tar.gz
-    $ rm ckeditor_3.5.1.tar.gz
+    $ rm ckeditor_3.6.1.tar.gz
 
 On you application configuration files (`config/typus`) you can now enable this
 new template where needed. Eg.
