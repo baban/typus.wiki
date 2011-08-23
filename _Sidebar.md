@@ -3,7 +3,6 @@
 * [Home](http://github.com/typus/typus/wiki)
 * [Changelog](https://github.com/typus/typus/blob/master/CHANGELOG)
 * [License](https://github.com/typus/typus/blob/master/MIT-LICENSE)
-* [Additional Resources](http://github.com/typus/typus/wiki/additional-resources)
 
 ## Installation
 
@@ -26,3 +25,14 @@
 * [Adding a Rich Text Editor](http://github.com/typus/typus/wiki/recipes-rich-text-editor)
 * [Single Table Inheritance](http://github.com/typus/typus/wiki/recipes-single-table-inheritance)
 * [Fixing 0-byte export issues on Heroku and other distributed platforms](https://github.com/typus/typus/wiki/recipes-export-on-heroku)
+
+## Misc
+
+* [Gems](http://rubygems.org/gems/typus)
+* [Plugin Source Code](http://github.com/typus/typus)
+* [Mailing List](http://groups.google.com/group/typus)
+* [Bug reports](https://github.com/typus/typus/issues)
+* [Contributors List](https://github.com/typus/typus/contributors)
+* [Donate](http://pledgie.com/campaigns/11233)
+* [Ruby Toolbox](http://ruby-toolbox.com/categories/rails_admin_interfaces.html)
+* [Using Heroku to host your Rails CMS](http://www.joshcrews.com/2010/03/using-heroku-to-host-your-rails-cms/)
