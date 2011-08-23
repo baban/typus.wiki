@@ -43,7 +43,7 @@ Recover password is disabled by default. To enable it you should provide an
 email address which will be shown as the sender.
 
     Typus.setup do |config|
-      config.mailer_sender = "blackhole@core.typuscms.com"
+      config.mailer_sender = "blackhole@core.typuscmf.com"
     end
 
 ## Master Role

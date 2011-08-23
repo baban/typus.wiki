@@ -74,9 +74,9 @@ You can directly participate in the support and development of **Typus**,
 including new features, by hiring our team to work on your project. We offer 
 customization services for modules and extensions for a fee.
 
-Send your inquiries to <contact@typuscms.com>.
+Send your inquiries to <contact@typuscmf.com>.
 
-[demo]: http://demo.typuscms.com/
+[demo]: http://demo.typuscmf.com/
 [donate]: http://pledgie.com/campaigns/11233
 [typus]: http://github.com/typus/typus
 [matz]: http://www.rubyist.net/~matz

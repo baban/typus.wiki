@@ -1,6 +1,6 @@
 # Additional Resources
 
-* [Application Demo](http://demo.typuscms.com/)
+* [Application Demo](http://demo.typuscmf.com/)
 * [Gems](http://rubygems.org/gems/typus)
 * [Plugin Source Code](http://github.com/typus/typus)
 * [Mailing List](http://groups.google.com/group/typus)
