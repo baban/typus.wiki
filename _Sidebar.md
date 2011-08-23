@@ -1,7 +1,8 @@
 ## Overview
 
 * [Home](http://github.com/typus/typus/wiki)
-* [Changelog](http://github.com/typus/typus/wiki/changelog)
+* [Changelog](https://github.com/typus/typus/blob/master/CHANGELOG)
+* [License](https://github.com/typus/typus/blob/master/MIT-LICENSE)
 * [Additional Resources](http://github.com/typus/typus/wiki/additional-resources)
 
 ## Installation
