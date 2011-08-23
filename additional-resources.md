@@ -7,7 +7,6 @@
 * [Bug reports](https://github.com/typus/typus/issues)
 * [Contributors List](https://github.com/typus/typus/contributors)
 * [Donate](http://pledgie.com/campaigns/11233)
-* [Setting up the CI server](http://github.com/typus/typus/wiki/ci-server)
 
 ## Elsewhere
 
