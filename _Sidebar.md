@@ -36,3 +36,4 @@
 * [Donate](http://pledgie.com/campaigns/11233)
 * [Ruby Toolbox](http://ruby-toolbox.com/categories/rails_admin_interfaces.html)
 * [Using Heroku to host your Rails CMS](http://www.joshcrews.com/2010/03/using-heroku-to-host-your-rails-cms/)
+* [A Look at Rails and Volume of Code](http://beacon.wharton.upenn.edu/404/2011/05/a-look-at-rails-and-volume-of-code/)
