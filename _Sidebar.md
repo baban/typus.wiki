@@ -16,6 +16,7 @@
 * [User Interface](http://github.com/typus/typus/wiki/customization-user-interface)
 * [Attribute Templates](http://github.com/typus/typus/wiki/customization-attribute-templates)
 * [Selectors](http://github.com/typus/typus/wiki/customization-selectors)
+* [Upgrade](http://github.com/typus/typus/wiki/upgrade)
 
 ## Recipes
 
