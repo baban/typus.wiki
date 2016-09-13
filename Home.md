@@ -1,4 +1,4 @@
-### Typus User Guide
+## Typus User Guide
 
 Typus is a control panel for Rails applications to allow trusted users edit structured content.
 
@@ -9,7 +9,7 @@ Typus is the “old latin” word for type which stands for:
     A category of people or things having common characteristics.
 
 
-### Key Features
+## Key Features
 
    * Built-in Authentication and Access Control Lists.
    * CRUD and custom actions for your models on a clean interface.
