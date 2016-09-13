@@ -74,3 +74,86 @@ If you want to customize views you can copy default views to your application:
 ```
 rails generate typus:views
 ```
+
+
+To see a list of Typus related tasks run:
+
+```
+rake -T typus
+```
+
+## Configuration
+
+* Initializers
+* Resources
+* Resource
+* Roles
+* Selectors
+* Custom CSS and Javascript
+
+## Customization
+
+*    Attribute Templates
+*    Custom CSS and Javascript
+*    Selectors
+*    User Interface
+
+## Recipes
+
+    * Configuration Files
+    * Custom Actions
+    * Custom Authentication
+    * Devise Authentication
+    * Using Typus’ export features on Heroku (fixes the 0 byte export issue)
+    * Adding a Rich Text Editor
+    * Single Table Inheritance
+
+## Misc
+
+   * Usage
+   * Upgrade
+
+## Contribute
+
+All of our hard work and help/support is free. We do have expenses to pay for this project and your donations do allow us to spend more time building and supporting the project.
+
+Some interesting ways to contribute to the project:
+
+*    Fork the project - Fork the project on GitHub and make it better.
+*    Tell everybody about Typus - Let us know and we’ll link back to you as well.
+*    Hire us to work on your next project - we build websites large and small.
+
+
+## Credits
+
+Somehow involved in the project:
+
+*    Yukihiro “matz” Matsumoto creator of Ruby, in my opinion, the most beautiful programming language.
+*    David Heinemeier Hansson for creating Rails.
+*    Django Admin who inspired part of the development, specially templates rendering and user interface.
+*    Our Contributors.
+
+## MIT License
+
+```
+Copyright (c) 2007-2013 Francesc Esplugas Marti
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
