@@ -88,24 +88,23 @@ rake -T typus
 * [Resource](configuration-resource)
 * [Roles](configuration-roles)
 * [Selectors](customization-selectors)
-* Custom CSS and Javascript
 
 ## Customization
 
-*    Attribute Templates
-*    Custom CSS and Javascript
-*    Selectors
-*    User Interface
+* [Attribute Templates](customization-attribute-templates)
+* Custom CSS and Javascript
+* [Selectors](customization-selectors)
+* [User Interface](customization-user-interface)
 
 ## Recipes
 
-* Configuration Files
-* Custom Actions
+* [Configuration Files](recipes-configuration-files)
+* [Custom Actions](recipes-custom-actions)
 * Custom Authentication
-* Devise Authentication
-* Using Typus’ export features on Heroku (fixes the 0 byte export issue)
-* Adding a Rich Text Editor
-* Single Table Inheritance
+* [Devise Authentication](recipes-devise-authentication)
+* [Using Typus’ export features on Heroku (fixes the 0 byte export issue)](recipes-export-on-heroku)
+* [Adding a Rich Text Editor](recipes-rich-text-editor)
+* [Single Table Inheritance](recipes-single-table-inheritance)
 
 ## Misc
 
