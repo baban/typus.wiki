@@ -83,7 +83,7 @@ rake -T typus
 
 ## Configuration
 
-* [Initializers](installation-generators-and-rake-tasks)
+* [Initializers](configuration-initializers)
 * Resources
 * Resource
 * Roles
