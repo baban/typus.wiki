@@ -108,7 +108,6 @@ rake -T typus
 
 ## Misc
 
-* [Usage](usage)
 * [Upgrade](upgrade)
 
 ## Contribute
