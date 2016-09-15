@@ -18,20 +18,20 @@ A category of people or things having common characteristics.
    * Integrated [paperclip](http://rubygems.org/gems/paperclip) and [dragonfly](http://rubygems.org/gems/dragonfly) attachments viewer.
    * Support for [Kaminari](http://rubygems.org/gems/kaminari) and [WillPaginate](http://rubygems.org/gems/will_paginate).
    * Supports Rails 4.0 and 3.2.
-   * Tested with SQLite3, MySQL and PostgreSQL.
-   * MIT License, the same as [Rails](http://rubyonrails.org/).
+   * Tested with **SQLite3**, **MySQL** and **PostgreSQL**.
+   * **MIT License**, the same as [Rails](http://rubyonrails.org/).
 
 ## Support
 
-You can directly participate in the support and development of Typus, including new features, by hiring our team to work on your project. We offer customization services for modules and extensions for a fee.
+You can directly participate in the support and development of **Typus**, including new features, by hiring our team to work on your project. We offer customization services for modules and extensions for a fee.
 
 Send your inquiries to contact@typuscmf.com.
 
 ## Installation
 
-Before installing make sure your application does not have any controller under controllers/admin as all Typus controllers will be generated there.
+Before installing make sure your application does not have any controller under controllers/admin as all **Typus** controllers will be generated there.
 
-To install Typus, edit the application Gemfile and add:
+To install **Typus**, edit the application Gemfile and add:
 
 ```
 gem 'typus'
