@@ -99,18 +99,18 @@ rake -T typus
 
 ## Recipes
 
-    * Configuration Files
-    * Custom Actions
-    * Custom Authentication
-    * Devise Authentication
-    * Using Typus’ export features on Heroku (fixes the 0 byte export issue)
-    * Adding a Rich Text Editor
-    * Single Table Inheritance
+* Configuration Files
+* Custom Actions
+* Custom Authentication
+* Devise Authentication
+* Using Typus’ export features on Heroku (fixes the 0 byte export issue)
+* Adding a Rich Text Editor
+* Single Table Inheritance
 
 ## Misc
 
-   * Usage
-   * Upgrade
+* Usage
+* Upgrade
 
 ## Contribute
 
