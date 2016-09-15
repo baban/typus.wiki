@@ -13,14 +13,13 @@ A category of people or things having common characteristics.
 
    * Built-in Authentication and Access Control Lists.
    * CRUD and custom actions for your models on a clean interface.
-   * Internationalized interface.
-   * Internationalized interface (See available translations)
+   * Internationalized interface ([See available translations](https://github.com/fesplugas/typus/tree/master/config/locales))
    * Customizable and extensible templates.
-   * Integrated paperclip and dragonfly attachments viewer.
-   * Support for Kaminari and WillPaginate.
+   * Integrated [paperclip](http://rubygems.org/gems/paperclip) and [dragonfly](http://rubygems.org/gems/dragonfly) attachments viewer.
+   * Support for [Kaminari](http://rubygems.org/gems/kaminari) and [WillPaginate](http://rubygems.org/gems/will_paginate).
    * Supports Rails 4.0 and 3.2.
    * Tested with SQLite3, MySQL and PostgreSQL.
-   * MIT License, the same as Rails.
+   * MIT License, the same as [Rails](http://rubyonrails.org/).
 
 ## Support
 
