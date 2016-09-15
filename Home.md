@@ -1,6 +1,6 @@
 ## Typus User Guide
 
-Typus is a control panel for Rails applications to allow trusted users edit structured content.
+Typus is a control panel for [Rails](https://web.archive.org/web/20160324145218/http://rubyonrails.org/) applications to allow trusted users edit structured content.
 
 It’s not a CMS with a full working system but it provides a part of the system: authentication, permissions and basic look and feel for your websites control panel. So using Rails with Typus lets you concentrate on your application instead of the bits to manage the system.
 
