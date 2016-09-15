@@ -84,10 +84,10 @@ rake -T typus
 ## Configuration
 
 * [Initializers](configuration-initializers)
-* Resources
-* Resource
-* Roles
-* Selectors
+* [Resources](configuration-resources)
+* [Resource](configuration-resource)
+* [Roles](configuration-roles)
+* [Selectors](customization-selectors)
 * Custom CSS and Javascript
 
 ## Customization
